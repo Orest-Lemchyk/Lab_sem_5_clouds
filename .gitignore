@@ -232,3 +232,8 @@ terraform.tfvars
 *.tfstate
 *.tfstate.*
 .terraform/
+loadtest/results/summary.*
+loadtest/results/smoke45s-summary.md
+loadtest/results/smoke-summary.md
+loadtest/results/instances-final.log
+loadtest/results/run-*/
