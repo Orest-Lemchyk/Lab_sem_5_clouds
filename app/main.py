@@ -1,10 +1,13 @@
 import os
+import time
+from contextlib import asynccontextmanager
+from pathlib import Path
 
 import pymysql
 from fastapi import Depends, FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Spotify-like API")
+SCHEMA_PATH = Path(__file__).resolve().parent.parent / "db" / "init.sql"
 
 
 def get_conn():
@@ -18,6 +21,36 @@ def get_conn():
         autocommit=False,
     )
 
+
+def init_schema():
+    conn = get_conn()
+    try:
+        with conn.cursor() as cur:
+            cur.execute("SHOW TABLES LIKE 'users'")
+            if cur.fetchone():
+                return
+            for stmt in SCHEMA_PATH.read_text(encoding="utf-8").split(";"):
+                if stmt.strip():
+                    cur.execute(stmt)
+        conn.commit()
+    finally:
+        conn.close()
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    for _ in range(10):
+        try:
+            init_schema()
+            break
+        except pymysql.err.OperationalError:
+            time.sleep(3)
+    else:
+        raise RuntimeError("Database is not available")
+    yield
+
+
+app = FastAPI(title="Spotify-like API", lifespan=lifespan)
 
 def db():
     conn = get_conn()
