@@ -225,5 +225,10 @@ __marimo__/
 
 .git
 .env
-terraform/
-__pycache__/.venv/
+.venv/
+__pycache__/
+
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
