@@ -5,17 +5,28 @@ variable "region" {
 
 variable "project" {
   type    = string
-  default = "spotify-lab"
+  default = "sensors-lab"
+}
+
+variable "api_key" {
+  description = "Ключ доступу до API (заголовок x-api-key)"
+  type        = string
+  sensitive   = true
+
+  validation {
+    condition     = length(var.api_key) >= 16
+    error_message = "api_key має містити щонайменше 16 символів."
+  }
 }
 
 variable "db_name" {
   type    = string
-  default = "spotify"
+  default = "sensors"
 }
 
 variable "db_user" {
   type    = string
-  default = "spotify_user"
+  default = "sensors_user"
 }
 
 variable "db_password" {
@@ -23,42 +34,24 @@ variable "db_password" {
   sensitive = true
 }
 
-variable "image_tag" {
-  type    = string
-  default = "latest"
-}
-
-variable "min_capacity" {
-  description = "Мінімальна кількість екземплярів (tasks) сервісу"
+variable "processor_max_concurrency" {
+  description = "Максимум одночасних викликів функції-обробника (обмежує кількість з'єднань до бази)"
   type        = number
-  default     = 1
-}
-
-variable "max_capacity" {
-  description = "Максимальна кількість екземплярів (за умовою лаби - не більше 4)"
-  type        = number
-  default     = 4
+  default     = 5
 
   validation {
-    condition     = var.max_capacity >= 1 && var.max_capacity <= 4
-    error_message = "max_capacity має бути від 1 до 4 (обмеження лабораторної роботи 2)."
+    condition     = var.processor_max_concurrency >= 2 && var.processor_max_concurrency <= 20
+    error_message = "processor_max_concurrency має бути від 2 до 20."
   }
 }
 
-variable "cpu_target" {
-  description = "Цільове середнє завантаження CPU (%), яке політика намагається підтримувати"
+variable "queue_max_receive_count" {
+  description = "Скільки разів повідомлення повертається в чергу, перш ніж потрапити в чергу недоставлених"
   type        = number
-  default     = 60
+  default     = 3
 }
 
-variable "scale_out_cooldown" {
-  description = "Період стабілізації після додавання екземплярів (с)"
-  type        = number
-  default     = 60
-}
-
-variable "scale_in_cooldown" {
-  description = "Період стабілізації після вилучення екземплярів (с)"
-  type        = number
-  default     = 300
+variable "log_retention_days" {
+  type    = number
+  default = 7
 }
