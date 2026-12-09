@@ -4,7 +4,9 @@
 
 ## Публічна адреса приймача
 
-Після `terraform apply` адресу дає `terraform -chdir=terraform output -raw api_url` (вигляд `https://XXXX.execute-api.eu-north-1.amazonaws.com`). Вимірювання приймає `POST <адреса>/measurements`. Після `terraform destroy` сервіс недоступний.
+https://6y4d0o83h3.execute-api.eu-north-1.amazonaws.com
+
+Вимірювання приймає `POST /measurements` за цією адресою, історію віддає `GET /sensors/{sensor_id}/history`. Адресу після розгортання дає `terraform -chdir=terraform output -raw api_url`. Після `terraform destroy` сервіс недоступний.
 
 ## Архітектура (AWS, регіон eu-north-1)
 
