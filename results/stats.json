@@ -1,0 +1,26 @@
+[
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "count": 4265,
+        "anomalies": 34,
+        "first_at": "2026-12-09T12:33:00.561000Z",
+        "last_at": "2026-12-09T12:38:00.510000Z"
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "count": 2985,
+        "anomalies": 18,
+        "first_at": "2026-12-09T12:33:00.562000Z",
+        "last_at": "2026-12-09T12:38:00.479000Z"
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "count": 5972,
+        "anomalies": 55,
+        "first_at": "2026-12-09T12:33:00.561000Z",
+        "last_at": "2026-12-09T12:38:00.573000Z"
+    }
+]

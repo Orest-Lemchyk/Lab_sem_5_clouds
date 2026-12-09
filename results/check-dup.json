@@ -1,0 +1,1 @@
+[{"sensor_id": "dup-01", "sensor_type": "temperature", "value": 21.5, "unit": "celsius", "location": {"lat": 50.45, "lon": 30.52}, "measured_at": "2026-01-01T10:00:00.000000Z", "delta": null, "is_anomaly": false, "anomaly_reason": null}]

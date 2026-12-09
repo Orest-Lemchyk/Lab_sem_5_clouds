@@ -1,0 +1,282 @@
+[
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 300.779,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:38:00.479000Z",
+        "delta": 23.358,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 295.531,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:38:00.385000Z",
+        "delta": 9.803,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 285.728,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:38:00.275000Z",
+        "delta": 17.772,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 277.421,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:38:00.181000Z",
+        "delta": 9.465,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 267.956,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:38:00.088000Z",
+        "delta": -9.647,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 277.603,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.980000Z",
+        "delta": -17.698,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 289.37,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.885000Z",
+        "delta": -28.733,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 295.301,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.776000Z",
+        "delta": -20.652,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 286.697,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.681000Z",
+        "delta": -10.739,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 297.436,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.588000Z",
+        "delta": -16.302,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 301.51,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.480000Z",
+        "delta": -16.189,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 315.953,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.387000Z",
+        "delta": 2.215,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 313.738,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.277000Z",
+        "delta": 1.121,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 317.699,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.184000Z",
+        "delta": -3.207,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 312.617,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:59.074000Z",
+        "delta": 4.844,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 318.103,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:58.979000Z",
+        "delta": 0.273,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 317.83,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:58.887000Z",
+        "delta": -12.733,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 330.563,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:58.778000Z",
+        "delta": 23.161,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 320.906,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:58.685000Z",
+        "delta": 11.734,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "light-01",
+        "sensor_type": "light",
+        "value": 309.172,
+        "unit": "lux",
+        "location": {
+            "lat": 50.4486,
+            "lon": 30.519
+        },
+        "measured_at": "2026-12-09T12:37:58.590000Z",
+        "delta": -12.536,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    }
+]

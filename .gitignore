@@ -222,18 +222,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
-.git
 .env
 .venv/
 __pycache__/
 
-terraform.tfvars
-*.tfstate
-*.tfstate.*
-.terraform/
-loadtest/results/summary.*
-loadtest/results/smoke45s-summary.md
-loadtest/results/smoke-summary.md
-loadtest/results/instances-final.log
-loadtest/results/run-*/
+functions/build/
+terraform/functions.zip
+terraform/terraform.tfvars
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform/

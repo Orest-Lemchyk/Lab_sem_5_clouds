@@ -1,0 +1,282 @@
+[
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.132,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.510000Z",
+        "delta": 0.486,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.094,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.447000Z",
+        "delta": 0.252,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 33.889,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.369000Z",
+        "delta": 0.243,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 33.646,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.307000Z",
+        "delta": -0.196,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 33.789,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.228000Z",
+        "delta": -0.053,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 33.842,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.165000Z",
+        "delta": -0.83,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.1,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.088000Z",
+        "delta": 0.046,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.054,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:38:00.026000Z",
+        "delta": -1.018,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.207,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.949000Z",
+        "delta": -0.1,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.095,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.885000Z",
+        "delta": -0.485,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.142,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.822000Z",
+        "delta": -0.094,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.236,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.745000Z",
+        "delta": -0.452,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.307,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.681000Z",
+        "delta": -0.014,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.321,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.605000Z",
+        "delta": -0.367,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.688,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.541000Z",
+        "delta": 0.166,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.522,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.465000Z",
+        "delta": -0.225,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.672,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.402000Z",
+        "delta": 0.092,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.58,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.325000Z",
+        "delta": -0.386,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 34.747,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.261000Z",
+        "delta": -0.033,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "hum-01",
+        "sensor_type": "humidity",
+        "value": 35.072,
+        "unit": "percent",
+        "location": {
+            "lat": 50.4547,
+            "lon": 30.5238
+        },
+        "measured_at": "2026-12-09T12:37:59.184000Z",
+        "delta": -0.056,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    }
+]

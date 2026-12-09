@@ -1,0 +1,282 @@
+[
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.852,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.573000Z",
+        "delta": 0.029,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.829,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.510000Z",
+        "delta": 0.304,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.872,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.463000Z",
+        "delta": 0.139,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.823,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.416000Z",
+        "delta": 0.087,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.733,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.369000Z",
+        "delta": 0.104,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.724,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.323000Z",
+        "delta": 0.161,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.736,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.259000Z",
+        "delta": 0.287,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.629,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.212000Z",
+        "delta": 0.079,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.583,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.165000Z",
+        "delta": 0.071,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.512,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.119000Z",
+        "delta": 0.027,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.449,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.073000Z",
+        "delta": -0.114,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.563,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:38:00.010000Z",
+        "delta": 0.039,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.524,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.964000Z",
+        "delta": -0.027,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.487,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.917000Z",
+        "delta": 0.057,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.485,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.870000Z",
+        "delta": 0.081,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.404,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.822000Z",
+        "delta": -0.076,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.43,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.760000Z",
+        "delta": -0.265,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.55,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.713000Z",
+        "delta": -0.075,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.48,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.665000Z",
+        "delta": -0.126,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    },
+    {
+        "sensor_id": "temp-01",
+        "sensor_type": "temperature",
+        "value": 18.625,
+        "unit": "celsius",
+        "location": {
+            "lat": 50.4501,
+            "lon": 30.5234
+        },
+        "measured_at": "2026-12-09T12:37:59.619000Z",
+        "delta": 0.228,
+        "is_anomaly": false,
+        "anomaly_reason": null
+    }
+]
