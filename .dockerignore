@@ -1,8 +1,0 @@
-.git
-.env
-terraform/
-__pycache__/
-.venv/
-loadtest/
-docs/
-*.md
